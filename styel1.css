@@ -1,0 +1,48 @@
+/* ---------- Global Style ---------- */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: #f2f5f8;
+  color: #333;
+  border: 1px solid red;
+}
+
+/* ---------- Container ---------- */
+.container {
+  width: 80%;
+  margin: auto;
+  padding: 20px;
+}
+
+/* ---------- Title ---------- */
+h1 {
+  text-align: center;
+  color: #2c7be5;
+  margin-bottom: 20px;
+}
+
+/* ---------- Box Style ---------- */
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  margin: 15px 0;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* ---------- Button ---------- */
+button {
+  background: #2c7be5;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 15px;
+}
+
+button:hover {
+  background: #195bb8;
+}
